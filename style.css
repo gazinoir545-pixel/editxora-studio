@@ -36,17 +36,17 @@
 }
 .video-link {
   display: block;
-  position: relative;
-  margin-top: 12px;
+  width: 180px;
+  margin: 12px auto;
   overflow: hidden;
   border-radius: 9px;
 }
 
 .video-link img {
   width: 100%;
-  display: block;
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 9 / 16;
   object-fit: cover;
+  display: block;
 }
 
 .video-link span {
