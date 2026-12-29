@@ -1,4 +1,4 @@
-# EDITXORA – Creative Editing Studio
+.# EDITXORA – Creative Editing Studio
 
 ### CREATE. EDIT. INSPIRE.
 
