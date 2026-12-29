@@ -1,1 +1,87 @@
- :18px;border-bottom:1px solid var(--line)}.nav.open{display:flex}.nav-cta{text-align:center}.hero{min-height:690px;padding:85px 7% 75px;align-items:flex-start}.hero-art{top:360px;right:7%;width:230px;height:270px;opacity:.75;transform:scale(.8) rotate(5deg);transform-origin:top right}.art-card{inset:20px;padding:20px}.art-card strong{font-size:38px}.art-ring{width:220px;height:220px}.ring-two{width:160px;height:160px;right:0;top:55px}.floating-tag{right:-25px;bottom:30px}.hero-content{max-width:100%}h1{font-size:65px;letter-spacing:-3px}.hero-note{margin-top:35px}.section{padding:75px 7%}.service-grid{grid-template-columns:1fr}.service-card{min-height:215px}.service-card p{min-height:0}.portfolio-grid{grid-template-columns:1fr}.project-visual{height:230px}.about{grid-template-columns:1fr;gap:15px}.about-mark{height:170px;font-size:75px}.contact-inner{grid-template-columns:1fr}.footer{padding:32px 7%;flex-direction:column;align-items:flex-start}.footer-links{flex-wrap:wrap}.footer>small{margin-top:5px}.scroll-cue{left:7%}}
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #080b14;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 20px;
+  background: #111827;
+  text-align: center;
+}
+
+nav {
+  padding: 15px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+  padding: 25px 0;
+}
+
+h1 {
+  color: #38bdf8;
+  margin-bottom: 15px;
+}
+
+h2 {
+  margin: 20px 0;
+}
+
+.card {
+  background: #151c2c;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 12px;
+  border: 1px solid #26344d;
+}
+
+button {
+  background: #38bdf8;
+  color: #080b14;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+input {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  width: 100%;
+  margin: 10px 0;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #111827;
+  margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+  nav a {
+    display: inline-block;
+    margin: 8px;
+  }
+
+  .container {
+    width: 94%;
+  }
+}
