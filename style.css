@@ -34,3 +34,26 @@
   border-radius: 9px;
   margin-top: 12px;
 }
+.video-link {
+  display: block;
+  position: relative;
+  margin-top: 12px;
+  overflow: hidden;
+  border-radius: 9px;
+}
+
+.video-link img {
+  width: 100%;
+  display: block;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.video-link span {
+  display: block;
+  padding: 12px;
+  text-align: center;
+  color: var(--cyan);
+  background: var(--panel);
+  font-weight: 600;
+}
