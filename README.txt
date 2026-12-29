@@ -1,9 +1,42 @@
-EDITXORA website files
-- index.html: website structure
-- style.css: design and responsive layout
-- script.js: mobile menu and contact form behaviour
+# EDITXORA – Creative Editing Studio
 
-Before publishing:
-1. Open script.js and replace your-email@example.com with your real studio email.
-2. Upload all three files (index.html, style.css, script.js) to the root of your hosting repository.
-3. Keep the filenames exactly as they are.
+### CREATE. EDIT. INSPIRE.
+
+Welcome to EDITXORA Studio!
+
+EDITXORA is a creative editing platform for video editors, designers and content creators.
+
+## Features
+
+- Video Editing
+- Photo Editing
+- Logo Design
+- Thumbnail Design
+- Creative Graphics
+- Social Media Designs
+- Editing Resources
+
+## Technologies Used
+
+- HTML
+- CSS
+- JavaScript
+
+## Website Design
+
+- Modern Dark Theme
+- Premium UI
+- Mobile Friendly
+- Responsive Layout
+
+## About
+
+EDITXORA Studio is a creative space
+for digital creators to explore,
+create and inspire.
+
+## Brand
+
+**EDITXORA STUDIO**
+
+CREATE. EDIT. INSPIRE.
