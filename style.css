@@ -73,8 +73,18 @@
   margin: 12px auto !important;
 }
 
+.portfolio-card .video-link {
+  display: block !important;
+  width: 120px !important;
+  max-width: 120px !important;
+  height: auto !important;
+  margin: 12px auto !important;
+  overflow: hidden;
+}
+
 .portfolio-card .video-link img {
-  width: 100% !important;
+  display: block !important;
+  width: 120px !important;
   height: 213px !important;
   object-fit: cover !important;
 }
