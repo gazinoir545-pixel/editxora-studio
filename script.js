@@ -19,9 +19,9 @@ document.getElementById('contactForm').addEventListener('submit', event => {
   const body = encodeURIComponent(
     `Name: ${form.get('name')}\nEmail: ${form.get('email')}\nService: ${form.get('service')}\n\nMessage:\n${form.get('message')}`
   );
-  if (studioEmail === 'your-email@example.com') {
+  if (studioEmail === 'ghazinoir545@gmail.com) {
     document.querySelector('.form-status').textContent =
-      'Demo form ready. To receive enquiries, replace your-email@example.com in script.js with your real email address.';
+      'Demo form ready. To receive enquiries, replace ghazinoi545@gmail.com in script.js with your real email address.';
     return;
   }
   window.location.href = `mailto:${studioEmail}?subject=${subject}&body=${body}`;
