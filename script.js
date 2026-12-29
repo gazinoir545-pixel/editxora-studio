@@ -19,7 +19,7 @@ document.getElementById('contactForm').addEventListener('submit', event => {
   event.preventDefault();
 
   const form = new FormData(event.currentTarget);
-  const studioEmail = 'gazinoir545@gmail.com';
+  const studioEmail = 'aatifidrisi02@gmail.com';
 
   const subject = encodeURIComponent(
     'EDITXORA Project Enquiry'
