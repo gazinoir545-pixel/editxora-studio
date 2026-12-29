@@ -73,6 +73,23 @@
   margin: 12px auto !important;
 }
 
+.portfolio-card {
+  padding: 12px !important;
+  border-radius: 9px !important;
+  max-width: 220px;
+  margin: auto;
+}
+
+.portfolio-card h3 {
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.portfolio-card p {
+  font-size: 11px;
+  margin-bottom: 5px;
+}
+
 .portfolio-card .video-link {
   display: block !important;
   width: 120px !important;
@@ -88,3 +105,4 @@
   height: 213px !important;
   object-fit: cover !important;
 }
+
