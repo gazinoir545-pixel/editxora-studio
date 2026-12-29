@@ -105,4 +105,27 @@
   height: 213px !important;
   object-fit: cover !important;
 }
+.youtube-channel-btn {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 13px 24px !important;
+  margin: 25px auto !important;
+  background: linear-gradient(135deg, #111520, #19212d) !important;
+  color: #56e4e0 !important;
+  border: 1px solid rgba(86,228,224,.5) !important;
+  border-radius: 8px !important;
+  font-family: var(--display);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .5px;
+  transition: .3s ease;
+}
 
+.youtube-channel-btn:hover {
+  background: #56e4e0 !important;
+  color: #090b12 !important;
+  box-shadow: 0 0 20px rgba(86,228,224,.2);
+  transform: translateY(-3px);
+}
