@@ -67,3 +67,15 @@
   border-radius: 8px;
   font-weight: 600;
 }
+.portfolio-card .video-link {
+  width: 180px !important;
+  max-width: 180px !important;
+  margin: 12px auto !important;
+}
+
+.portfolio-card .video-link img {
+  width: 100% !important;
+  height: 320px !important;
+  aspect-ratio: auto !important;
+  object-fit: cover !important;
+}
