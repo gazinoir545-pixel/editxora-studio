@@ -276,3 +276,24 @@
   transform: translateY(-3px);
   box-shadow: 0 12px 28px rgba(86, 228, 224, 0.2);
 }
+
+@media (max-width: 600px) {
+  .hero-actions {
+    position: relative;
+    z-index: 50;
+    gap: 14px;
+  }
+
+  .hero-actions .button {
+    position: relative;
+    z-index: 51;
+    width: 100%;
+    min-height: 56px;
+    box-sizing: border-box;
+  }
+
+  .hero-art {
+    z-index: 0 !important;
+    pointer-events: none;
+  }
+}
