@@ -202,6 +202,53 @@
   pointer-events: none;
 }
 
+
+@media (max-width: 600px) {
+  .comparison-image {
+    width: 100%;
+    max-width: 100%;
+    margin: 20px auto 25px;
+    border-radius: 12px;
+  }
+
+  .service-grid {
+    gap: 12px;
+  }
+
+  .service-card {
+    min-height: 0;
+    padding: 22px;
+  }
+}
+
+.hero-content {
+  position: relative;
+  z-index: 5;
+}
+
+.hero-actions {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.hero-actions .button {
+  min-height: 52px;
+  padding: 14px 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+}
+
+.hero-art {
+  z-index: 1;
+  pointer-events: none;
+}
+
 @media (max-width: 600px) {
   .hero-actions {
     flex-direction: column;
