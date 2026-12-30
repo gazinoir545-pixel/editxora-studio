@@ -129,3 +129,23 @@
   box-shadow: 0 0 20px rgba(86,228,224,.2);
   transform: translateY(-3px);
 }
+
+.hero-video {
+  width: 100%;
+  max-width: 650px;
+  margin: 25px auto;
+  padding: 0 16px;
+  box-sizing: border-box;
+}
+
+.hero-video video {
+  width: 100%;
+  display: block;
+  height: auto;
+  border-radius: 22px;
+  object-fit: contain;
+  background: #111520;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(86, 228, 224, 0.22);
+}
+
