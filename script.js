@@ -15,28 +15,36 @@ nav.querySelectorAll('a').forEach(link => {
 document.getElementById('year').textContent =
   new Date().getFullYear();
 
-document.getElementById('contactForm').addEventListener('submit', event => {
+const contactForm = document.getElementById('contactForm');
+
+contactForm.addEventListener('submit', async event => {
   event.preventDefault();
 
-  const form = new FormData(event.currentTarget);
-  const studioEmail = 'aatifidrisi02@gmail.com';
+  const button = contactForm.querySelector('.submit-button');
+  button.textContent = 'Sending...';
+  button.disabled = true;
 
-  const subject = encodeURIComponent(
-    'EDITXORA Project Enquiry'
-  );
+  try {
+    const response = await fetch(contactForm.action, {
+      method: 'POST',
+      body: new FormData(contactForm),
+      headers: {
+        Accept: 'application/json'
+      }
+    });
 
-  const body = encodeURIComponent(
-    `Name: ${form.get('name')}
-Email: ${form.get('email')}
-Service: ${form.get('service')}
+    if (response.ok) {
+      contactForm.querySelector('.form-status').textContent =
+        'Enquiry sent successfully! Thank you.';
+      contactForm.reset();
+    } else {
+      throw new Error('Submission failed');
+    }
+  } catch (error) {
+    contactForm.querySelector('.form-status').textContent =
+      'Something went wrong. Please try again.';
+  }
 
-Message:
-${form.get('message')}`
-  );
-
-  window.location.href =
-    `mailto:${studioEmail}?subject=${subject}&body=${body}`;
+  button.textContent = 'Submit Enquiry ↗';
+  button.disabled = false;
 });
-
-
-  
