@@ -21,30 +21,41 @@ contactForm.addEventListener('submit', async event => {
   event.preventDefault();
 
   const button = contactForm.querySelector('.submit-button');
-  button.textContent = 'Sending...';
+  const status = contactForm.querySelector('.form-status');
+
   button.disabled = true;
+  button.textContent = 'Sending...';
+  status.textContent = '';
 
   try {
-    const response = await fetch(contactForm.action, {
-      method: 'POST',
-      body: new FormData(contactForm),
-      headers: {
-        Accept: 'application/json'
-      }
-    });
+    const formData = new FormData(contactForm);
+    const data = Object.fromEntries(formData.entries());
 
-    if (response.ok) {
-      contactForm.querySelector('.form-status').textContent =
-        'Enquiry sent successfully! Thank you.';
-      contactForm.reset();
-    } else {
+    const response = await fetch(
+      'https://formsubmit.co/ajax/aatifidrisi02@gmail.com',
+      {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Accept': 'application/json'
+        },
+        body: JSON.stringify(data)
+      }
+    );
+
+    const result = await response.json();
+
+    if (!response.ok || result.success === false) {
       throw new Error('Submission failed');
     }
+
+    status.textContent = 'Enquiry sent successfully!';
+    contactForm.reset();
+
   } catch (error) {
-    contactForm.querySelector('.form-status').textContent =
-      'Something went wrong. Please try again.';
+    status.textContent = 'Something went wrong. Please try again.';
   }
 
-  button.textContent = 'Submit Enquiry ↗';
   button.disabled = false;
+  button.innerHTML = 'Submit Enquiry ↗';
 });
